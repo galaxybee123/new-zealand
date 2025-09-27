@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>新西兰 — 纯净自然之国</title>
+<style>
+  /* Reset & base */
+  * {
+    margin: 0; padding: 0; box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  body {
+    background: #e6f0fa;
+    color: #1a1a1a;
+    line-height: 1.6;
+  }
+  header {
+    background: linear-gradient(90deg, #004080, #3399ff);
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+    box-shadow: 0 3px 8px rgba(51, 153, 255, 0.6);
+  }
+  header h1 {
+    font-size: 2.8rem;
+    margin-bottom: 8px;
+  }
+  header p {
+    font-size: 1.2rem;
+    font-style: italic;
+  }
+  main {
+    max-width: 960px;
+    margin: 30px auto;
+    padding: 0 20px 40px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 64, 128, 0.15);
+  }
+  section {
+    margin-bottom: 40px;
+  }
+  section h2 {
+    border-left: 6px solid #3399ff;
+    padding-left: 12px;
+    color: #004080;
+    margin-bottom: 18px;
+    font-size: 1.8rem;
+  }
+  section img {
+    max-width: 100%;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    box-shadow: 0 4px 10px rgba(51, 153, 255, 0.3);
+  }
+  p {
+    font-size: 1rem;
+    color: #333;
+  }
+
+  /* Nav Tabs */
+  nav {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+  }
+  nav button {
+    background: #cce4ff;
+    border: none;
+    padding: 10px 18px;
+    margin: 0 6px;
+    cursor: pointer;
+    font-size: 1rem;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+    color: #004080;
+    font-weight: 600;
+  }
+  nav button.active,
+  nav button:hover {
+    background: #004080;
+    color: white;
+    box-shadow: 0 3px 6px rgba(0,64,128,0.6);
+  }
+
+  /* Responsive */
+  @media (max-width: 600px) {
+    header h1 {
+      font-size: 2rem;
+    }
+    section h2 {
+      font-size: 1.4rem;
+    }
+  }
+
+header {
+  position: relative;
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+  /* 背景图和渐变遮罩叠加 */
+  background:
+    linear-gradient(rgba(0, 64, 128, 0.6), rgba(0, 64, 128, 0.6)),
+    url('IMAGES/NZVIEW.jpg') no-repeat center center/cover;
+  box-shadow: 0 3px 8px rgba(0, 64, 128, 0.7);
+  border-radius: 10px;
+}
+
+</style>
+</head>
+<body>
+
+<header>
+  <h1>新西兰 — 纯净自然之国</h1>
+  
+</header>
+
+<!-- 新增部分：国旗和简短介绍 -->
+<section style="max-width: 960px; margin: 20px auto; padding: 0 20px; text-align: center;">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Flag_of_New_Zealand.svg" alt="新西兰国旗" style="width: 160px; border: 2px solid #004080; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,64,128,0.3);" />
+  <p style="margin-top: 15px; font-size: 1.1rem; color: #004080; max-width: 700px; margin-left: auto; margin-right: auto;">
+    新西兰位于南太平洋，是一个以壮丽自然风光闻名的国家，拥有丰富的毛利文化和多元融合的现代社会。这里是探险和生态旅游的理想之地。
+  </p>
+</section>
+
+<nav>
+  <button class="tab-btn active" data-tab="geography">地理</button>
+  <button class="tab-btn" data-tab="culture">文化</button>
+  <button class="tab-btn" data-tab="history">历史</button>
+  <button class="tab-btn" data-tab="sights">景点</button>
+  <button class="tab-btn" data-tab="food">美食</button>
+</nav>
+
+
+<main>
+  <section id="geography" class="tab-content">
+    <h2>地理</h2>
+    <img src="IMAGES/NZMAP.jpg" height="500" width="500" alt="新西兰地图" />
+    <p>新西兰位于南太平洋西南部，距离澳大利亚东南约1500公里，由北岛、南岛以及数百个小岛组成。这个岛国的总面积约为27万平方公里，地形多样，拥有丰富的自然景观。</br>
+</br>
+北岛以火山活动闻名，拥有多个活跃和休眠火山，例如著名的汤加里罗国家公园。这里还有新西兰最大的城市奥克兰，地处火山环绕的地区，环境优美。北岛气候温暖湿润，适合农业和人类居住。</br>
+</br>
+
+南岛以壮观的山脉和冰川著称，特别是南阿尔卑斯山脉纵贯全岛，形成了新西兰最高峰库克山。南岛西岸雨量丰富，覆盖着茂密的原始雨林，而东岸则相对干燥，拥有大片牧场和葡萄园。米尔福德峡湾等峡湾风景是这里的著名旅游胜地。</br>
+</br>
+
+新西兰的地理环境造就了多样的生态系统，包括丰富的动植物资源。它的湖泊、河流和森林不仅提供了绝佳的自然风光，也为生态保护和户外活动提供了广阔空间。由于地处环太平洋火山带，新西兰还常有地震和火山活动，形成了独特的地质特征。</p>
+  </section>
+
+  <section id="culture" class="tab-content" style="display:none;">
+    <h2>文化</h2>
+    <img src="IMAGES/NZCULTURE2.jpg"alt="毛利文化" />
+    <p>新西兰文化是多元融合的典范，主要由原住民毛利文化和欧洲移民文化两大支柱构成。毛利人是新西兰的原住民族，约在公元13世纪从波利尼西亚迁徙而来，他们独特的语言、艺术和传统习俗至今在新西兰社会中占有重要地位。</br>
+</br>
+毛利文化以其精美的雕刻、编织和图腾符号闻名，特别是具有象征意义的“毛利纹身”（Moko）和激昂的战舞“Haka”广为人知。Haka不仅是毛利部落的传统舞蹈，也是新西兰橄榄球队“全黑队”在比赛前展现斗志的标志。毛利语言（Te Reo Māori）在新西兰享有官方语言地位，学校和媒体中都能看到其活跃的应用。</br>
+</br>
+欧洲移民主要来自英国，他们于19世纪开始大量定居，带来了英语语言、基督教信仰及西方的法律和教育体系。新西兰现代社会体现了西方民主、自由和多元包容的价值观，艺术、文学和音乐等领域均有丰富的发展。</br>
+</br>
+此外，新西兰也是一个移民国家，亚裔、太平洋岛屿等多族裔文化共同交织，形成了丰富多彩的社会风貌。节庆活动如“毛利文化节”和“怀唐伊日”既展示传统，也推动文化交流。新西兰人普遍热爱户外运动和环保生活，文化中体现出对自然的尊重与热爱。</p>
+  </section>
+
+  <section id="history" class="tab-content" style="display:none;">
+    <h2>历史</h2>
+    <img src="IMAGES/NZMAORI2.jfif" alt="新西兰早期历史" />
+    <p>新西兰的历史可以追溯到约公元1250年至1300年，第一批波利尼西亚探险者，也就是毛利人，抵达这片土地并定居下来。毛利文化逐渐发展出独特的社会结构、语言和丰富的传统艺术。毛利人在这片土地上建立了许多部落，并以捕鱼、狩猎和农业为生。</br>
+</br>
+18世纪末，欧洲探险家首次抵达新西兰，1770年英国探险家詹姆斯·库克船长对新西兰进行了详细的地图绘制，并开启了与欧洲的联系。19世纪初，传教士和贸易商陆续来到，欧洲移民逐渐增多。1840年，新西兰签署了《怀唐伊条约》，这是毛利人与英国王室之间的正式协议，标志着新西兰成为英国殖民地。该条约至今仍是新西兰法律和政治的重要基础，但在历史上也引发了不少关于土地和主权的争议。</br>
+</br>
+随着殖民化进程，新西兰逐步建立了现代的政治和法律体系，20世纪初取得自治权，成为英联邦中的独立国家。两次世界大战中，新西兰积极参与国际事务，赢得了国际声誉。如今，新西兰是一 个多元文化融合的现代国家，尊重毛利传统与权利，同时注重经济发展和环保。</p>
+  </section>
+
+  <section id="sights" class="tab-content" style="display:none;">
+    <h2>著名景点</h2>
+    <p>
+北岛的汤加里罗国家公园是新西兰最古老的国家公园，以活火山和丰富的地热活动闻名。这里的汤加里罗穿越步道被誉为世界上最美的徒步路线之一，穿越火山口、碧蓝的湖泊和荒野景观。</br>
+<img src="IMAGES/NZNATIONALPARK.jfif"/>
+</br>
+奥克兰作为新西兰最大城市，拥有美丽的港湾和众多岛屿，如怀赫科岛，是休闲和文化体验的好去处。惠灵顿，作为首都，融合了现代艺术、博物馆和迷人的海滨风光。</br>
+<img src="IMAGES/AUCKLAND.jpg" height= 250 width=300/>
+</br>
+南岛以其壮观的山脉和峡湾著称。米尔福德峡湾是南岛西海岸最著名的自然奇观，以其深邃的峡湾、瀑布和丰富的野生动物而闻名。库克山国家公园则拥有新西兰最高峰库克山，适合登山和滑雪。皇后镇则是极限运动的天堂，提供蹦极、滑翔伞和喷射快艇等多种户外体验。</br>
+<img src="IMAGES/MOUNTCOOK.jfif"/>
+</br>
+此外，罗托鲁瓦以其独特的毛利文化和地热景观吸引了众多游客，地热温泉、间歇泉和泥浆池是这里的特色。新西兰的每个角落都充满了自然奇迹和丰富的文化体验，是探索自然与冒险的理想之地。</br>
+<img src="IMAGES/ROTORUA.jfif"/>
+</br>
+总之，新西兰以其壮丽的自然风光闻名世界，拥有众多令人叹为观止的旅游胜地。南北岛上散布着国家公园、湖泊、山脉和海岸线，吸引了大量探险和自然爱好者。</br>
+</br>
+</p>
+  </section>
+
+  <section id="food" class="tab-content" style="display:none;">
+    <h2>美食</h2>
+    <p>新西兰的美食文化融合了欧洲、毛利和太平洋岛屿的传统，强调新鲜的本地食材和自然风味。作为一个拥有丰富海洋资源和肥沃土地的国家，新西兰的美食既多样又独具特色。</br>
+</br>
+海鲜是新西兰饮食的重要组成部分。来自清澈海域的新鲜牡蛎、青口贝、鳕鱼和三文鱼深受欢迎。尤其是绿唇贻贝（Green-lipped mussels），因其独特的风味和营养价值而闻名世界。沿海地区的海鲜烧烤（BBQ）更是新西兰人的常见聚餐方式。
+<img src="IMAGES/MUSSELS.jfif"/> </br>
+肉类美食也极具特色。新西兰以优质羊肉著称，烤羊腿和羊排是传统佳肴，味道鲜美且肉质细嫩。牛肉和鹿肉也是当地餐桌上的常见选择。烤肉（Hāngī）是毛利传统烹饪方式，使用地下蒸烤技术，将肉类和蔬菜一起慢炖，赋予食物独特的烟熏香味。</br>
+<img src="IMAGES/HANGI.jfif"/></br>
+新西兰的乳制品同样享誉全球。奶酪和黄油在当地饮食中占有重要地位，许多地方的农场也提供新鲜的牛奶和乳制品。甜点方面，帕夫洛娃蛋白霜甜点是新西兰的国民甜品，外脆内软，搭配鲜奶油和新鲜水果，口感丰富。</br>
+<img src="IMAGES/MERINGUE.jfif"/></br>
+此外，新西兰的咖啡文化也十分发达，咖啡馆遍布城市和乡村，提供各式手工咖啡和本地烘焙的美味点心。新西兰人热爱户外生活，这种生活方式也反映在其轻松且多样的饮食文化中。</br>
+<img src="IMAGES/COFFEE.jfif"/></br>
+总之，新西兰的美食绝对值得一试。</br>
+</p>
+  </section>
+</main>
+
+<script>
+  const buttons = document.querySelectorAll('nav button');
+  const sections = document.querySelectorAll('.tab-content');
+
+  buttons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      buttons.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      const tab = btn.getAttribute('data-tab');
+      sections.forEach(section => {
+        section.style.display = section.id === tab ? 'block' : 'none';
+      });
+    });
+  });
+</script>
+
+</body>
+</html>
